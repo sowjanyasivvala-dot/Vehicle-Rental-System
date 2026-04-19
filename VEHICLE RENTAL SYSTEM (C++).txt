@@ -1,0 +1,110 @@
+VEHICLE RENTAL SYSTEM (C++)
+
+A console-based **Vehicle Rental Management System** developed using **C++ and Object-Oriented Programming (OOP)** concepts. This project simulates real-world vehicle rental operations such as booking, billing, damage tracking, and vehicle management
+
+FEATURES
+
+ Admin Login System (file-based authentication)
+ Add new vehicles (Car/Bike)
+ Display all vehicles with status
+ Rent vehicles to customers
+ Damage tracking (Minor / Major)
+ Automatic fine calculation
+ Final bill generation (Rent + Fine)
+ Return vehicle system
+ Delete vehicle (only if not rented)
+ File handling for data persistence
+
+
+ TECHNOLOGIES USED 
+
+  Language: C++
+  Concepts: OOP (Encapsulation, Inheritance, Polymorphism, Abstraction)
+  Libraries:
+
+   `<iostream>` – input/output
+   `<vector>` – dynamic storage
+   `<fstream>` – file handling
+   `<limits>` – input handling
+
+ PROJECT STRUCTURE
+
+
+ Vehicle-Rental-System
+
+
+├── main.cpp          # Main source code
+├── vehicles.txt      # Stores vehicle data
+├── admin.txt         # Stores admin credentials
+└── README.md         # Project documentation
+
+ HOW TO RUN
+
+  1. Open the project in any C++ IDE (Dev-C++, CodeBlocks, VS Code)
+  2. Compile the program:
+
+   g++ main.cpp -o rental
+   
+  3. Run the program:
+   
+   ./rental
+   
+
+
+DEFAULT LOGIN
+
+Username: admin
+Password: 1234
+
+
+
+ DEMO FLOW 
+
+ 1. Login
+ 2. Add Vehicle
+ 3. Rent Vehicle
+ 4. Report Damage
+ 5. Return Vehicle (Bill Generated)
+ 6. Delete Vehicle
+
+ OOP CONCEPTS USED 
+
+   Encapsulation → Data hiding using classes
+   Inheritance → Car and Bike derived from Vehicle
+   Polymorphism → Different rent calculations
+   Abstraction → Abstract base class
+
+
+  ADVANTAGES 
+
+   Reduces manual work
+   Accurate billing system
+   Easy vehicle tracking
+   Real-world simulation
+
+
+
+  LIMITATIONS
+
+  Console-based (no GUI)
+  Single user (admin only)
+  Basic file handling (no database)
+
+  FUTURE ENHANCEMENTS
+
+   GUI interface (Qt/Web)
+   Online booking system
+   Payment integration
+   Database (MySQL)
+   Multi-user login system
+
+   CONCLUSION
+
+   This project demonstrates how **OOP concepts** can be applied to build a real-world system. It efficiently manages vehicle rentals, billing, and damage tracking.
+
+
+   AUTHOR
+
+  SOWJANYA SIVVALA 
+  SRM UNIVERSITY AP
+
